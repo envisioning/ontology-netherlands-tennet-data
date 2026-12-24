@@ -84,7 +84,7 @@
     "language": "nl",
     "updated_at": "2026-12-24T14:30:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M0 0H12L10 2H0Z\"/></g><g style=\"animation-delay:45ms\"><text x=\"6\" y=\"12\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" font-size=\"12\">T</text></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"8\" cy=\"3\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"8 3\" style=\"--x:64.28571428571429%;--y:28.571428571428573%;animation-delay:0ms\" d=\"M.5 5C2.75 1 11.75 0 12 4.75V5.5H5.75L8 3.75Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"2\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"2 6\" style=\"--x:21.428571428571427%;--y:50%;animation-delay:85ms\" d=\"M.25 6H3.5V10C1 9.5-.5 8 .25 6Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"10\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"10 7\" style=\"--x:78.57142857142857%;--y:57.142857142857146%;animation-delay:170ms\" d=\"M4.5 8.25L6.25 7L11.75 6C10.75 8.75 7 10.75 4.25 10L5.5 9.25L9 8.25Z\"/></g></svg>",
   "translations": {
     "nl": {
       "Electricity transmission system operator": "Landelijke netbeheerder (TSO) voor elektriciteit",
@@ -4581,7 +4581,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-24T13:40:36.327Z",
+  "built_at": "2026-12-24T16:46:54.419Z",
   "implications": [
     {
       "id": "imp-14-8b-capex-surge",
@@ -5466,7 +5466,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-tennet",
-    "checked_at": "2026-12-24T13:40:36.311Z",
+    "checked_at": "2026-12-24T16:46:54.406Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -6879,6 +6879,71 @@
         }
       ]
     },
+    "tech:high-temperature-superconductivity-5aabf943-14ad-4e68-a69d-3660c9d2565c": {
+      "level": 8,
+      "explainer": "high-temperature-superconductivity",
+      "explainer_text": {
+        "headline": "Cooled with liquid nitrogen, these materials carry current with zero resistance.",
+        "caption": "A conventional conductor loses energy as heat along the way, while a superconductor loses none to resistance."
+      },
+      "description": [
+        "High-temperature superconductors (HTS) are materials that exhibit zero electrical resistance when cooled to temperatures above that of liquid nitrogen (-196°C or 77K). This property allows electricity to flow without energy loss, a significant departure from conventional conductors which generate heat due to resistance.",
+        "Current applications are emerging in niche areas. For instance, HTS materials are used in cryogenic receiver front-end (CRFE) filters for cellular base stations, improving signal clarity. Prototypes have been demonstrated using dry ice cooling, and research is actively exploring pathways towards achieving superconductivity at even higher, potentially room temperatures. The vision for HTS includes revolutionary technologies such as truly lossless power transmission lines, efficient magnetic levitation for transportation, and compact, high-density energy storage systems.",
+        "Ongoing research efforts are concentrated on discovering novel HTS materials with higher critical temperatures and improving the scalability and cost-effectiveness of manufacturing processes. Overcoming these challenges is crucial for unlocking the broader commercial potential of HTS in sectors like energy grids, transportation, and advanced electronics."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1986",
+          "event": "Bednorz and Müller at IBM Zürich found superconductivity at 35 K in La-Ba-Cu-O, the start of copper-oxide high-Tc superconductors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity",
+            "title": "High-temperature superconductivity"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1987-02",
+          "event": "Wu, Chu and colleagues at Houston and Alabama showed a Y-Ba-Cu-O transition at 80-93 K, above liquid nitrogen temperature, by resistance and magnetic measurements.",
+          "confidence": "high",
+          "source": {
+            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.58.908",
+            "title": "Superconductivity at 93 K in a new mixed-phase Y-Ba-Cu-O compound system at ambient pressure"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1987-07",
+          "event": "IBM built dc SQUIDs from YBa2Cu3Oy thin films, a working lab device that combines film, weak links and loop.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/6474777",
+            "title": "Quantum interference devices made from superconducting oxide thin films"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1996-06",
+          "event": "Illinois Superconductor reported a field trial of its HTS SpectrumMaster filter at a Southwestern Bell Mobile Systems commercial cell site in Dallas.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rcrwireless.com/19960624/archived-articles/national-briefs-2",
+            "title": "National briefs (RCR Wireless, 1996-06-24)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1997-01",
+          "event": "Illinois Superconductor reported SpectrumMaster HTS filter systems shipped and installed at four commercial US locations, with $600,000 in orders. NIST dates the start of sales to 1996.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rcrwireless.com/19970106/archived-articles/ill-superconductor-notes-new-orders",
+            "title": "Ill. Superconductor notes new orders (RCR Wireless, 1997-01-06)"
+          }
+        }
+      ]
+    },
     "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
       "level": 9,
       "explainer": "ultra-high-voltage-power-grid",
@@ -7016,71 +7081,6 @@
         }
       ]
     },
-    "tech:high-temperature-superconductivity-5aabf943-14ad-4e68-a69d-3660c9d2565c": {
-      "level": 8,
-      "explainer": "high-temperature-superconductivity",
-      "explainer_text": {
-        "headline": "Cooled with liquid nitrogen, these materials carry current with zero resistance.",
-        "caption": "A conventional conductor loses energy as heat along the way, while a superconductor loses none to resistance."
-      },
-      "description": [
-        "High-temperature superconductors (HTS) are materials that exhibit zero electrical resistance when cooled to temperatures above that of liquid nitrogen (-196°C or 77K). This property allows electricity to flow without energy loss, a significant departure from conventional conductors which generate heat due to resistance.",
-        "Current applications are emerging in niche areas. For instance, HTS materials are used in cryogenic receiver front-end (CRFE) filters for cellular base stations, improving signal clarity. Prototypes have been demonstrated using dry ice cooling, and research is actively exploring pathways towards achieving superconductivity at even higher, potentially room temperatures. The vision for HTS includes revolutionary technologies such as truly lossless power transmission lines, efficient magnetic levitation for transportation, and compact, high-density energy storage systems.",
-        "Ongoing research efforts are concentrated on discovering novel HTS materials with higher critical temperatures and improving the scalability and cost-effectiveness of manufacturing processes. Overcoming these challenges is crucial for unlocking the broader commercial potential of HTS in sectors like energy grids, transportation, and advanced electronics."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1986",
-          "event": "Bednorz and Müller at IBM Zürich found superconductivity at 35 K in La-Ba-Cu-O, the start of copper-oxide high-Tc superconductors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/High-temperature_superconductivity",
-            "title": "High-temperature superconductivity"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1987-02",
-          "event": "Wu, Chu and colleagues at Houston and Alabama showed a Y-Ba-Cu-O transition at 80-93 K, above liquid nitrogen temperature, by resistance and magnetic measurements.",
-          "confidence": "high",
-          "source": {
-            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.58.908",
-            "title": "Superconductivity at 93 K in a new mixed-phase Y-Ba-Cu-O compound system at ambient pressure"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1987-07",
-          "event": "IBM built dc SQUIDs from YBa2Cu3Oy thin films, a working lab device that combines film, weak links and loop.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6474777",
-            "title": "Quantum interference devices made from superconducting oxide thin films"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1996-06",
-          "event": "Illinois Superconductor reported a field trial of its HTS SpectrumMaster filter at a Southwestern Bell Mobile Systems commercial cell site in Dallas.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rcrwireless.com/19960624/archived-articles/national-briefs-2",
-            "title": "National briefs (RCR Wireless, 1996-06-24)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1997-01",
-          "event": "Illinois Superconductor reported SpectrumMaster HTS filter systems shipped and installed at four commercial US locations, with $600,000 in orders. NIST dates the start of sales to 1996.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rcrwireless.com/19970106/archived-articles/ill-superconductor-notes-new-orders",
-            "title": "Ill. Superconductor notes new orders (RCR Wireless, 1997-01-06)"
-          }
-        }
-      ]
-    },
     "tech:ultra-high-voltage-dc-transmission-4c527c33-eb57-4ea3-9f88-8e602440bc6c": {
       "level": 7,
       "explainer": "ultra-high-voltage-dc-transmission",
@@ -7167,6 +7167,41 @@
           "source": {
             "url": "https://federallabs.org/communications/federal-lab-news/with-nrel-technology,-every-home-can-be-its-own-power-plant",
             "title": "With NREL technology, every home can be its own power plant"
+          }
+        }
+      ]
+    },
+    "tech:room-temperature-superconductor-a6ed737c-8deb-4e74-9714-9162377ec6f3": {
+      "level": 2,
+      "explainer": "room-temperature-superconductor",
+      "explainer_text": {
+        "headline": "A room-temperature superconductor would carry current with zero resistance and no cooling system.",
+        "caption": "Power could travel vast distances without losses, but the material remains hypothetical: no claim has been reproducibly verified."
+      },
+      "description": [
+        "These technologies are materials that can conduct electricity with zero resistance at ambient temperatures and pressures, eliminating the need for expensive and energy-intensive cooling systems required by current superconductors. Conventional superconductors only work at extremely low temperatures (typically below -200°C), requiring liquid helium or nitrogen cooling that makes them impractical for most applications. A room-temperature superconductor would enable lossless power transmission, ultra-efficient electrical devices, and new applications in computing, transportation, and energy storage.",
+        "The discovery of a room-temperature superconductor would be transformative across multiple industries. Power grids could transmit electricity over vast distances without losses, dramatically improving efficiency and enabling renewable energy from remote locations. Magnetic levitation trains could become economically viable, electric motors and generators could achieve near-perfect efficiency, and quantum computers could operate without complex cooling systems. The technology would also enable ultra-strong electromagnets for applications ranging from medical imaging to particle accelerators.",
+        "At TRL 2, room-temperature superconductors remain hypothetical, with numerous claims over the years that have not been reproducibly verified. Research continues to explore various material classes including hydrides under pressure, cuprates, and novel carbon-based materials. The technology faces fundamental challenges including understanding the mechanisms that could enable room-temperature superconductivity, synthesizing stable materials, and verifying claims with rigorous experimental protocols. However, the potential impact is so enormous that research continues despite the difficulty."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1911-04",
+          "event": "Onnes observed the electrical resistance of mercury vanish at 4.19 K in Leiden, the first observation of superconductivity.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aps.org/apsnews/2007/04/this-month-in-physics-history",
+            "title": "This Month in Physics History: April 1911, Onnes discovers superconductivity"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1964-06",
+          "event": "W. A. Little formulated, in theory, organic polymer superconductors with transition temperatures well above room temperature.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.134.A1416",
+            "title": "Possibility of Synthesizing an Organic Superconductor"
           }
         }
       ]
@@ -7510,38 +7545,100 @@
         }
       ]
     },
-    "tech:room-temperature-superconductor-a6ed737c-8deb-4e74-9714-9162377ec6f3": {
-      "level": 2,
-      "explainer": "room-temperature-superconductor",
+    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
+      "level": 7,
+      "explainer": "solid-state-transformers",
       "explainer_text": {
-        "headline": "A room-temperature superconductor would carry current with zero resistance and no cooling system.",
-        "caption": "Power could travel vast distances without losses, but the material remains hypothetical: no claim has been reproducibly verified."
+        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
+        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
       },
       "description": [
-        "These technologies are materials that can conduct electricity with zero resistance at ambient temperatures and pressures, eliminating the need for expensive and energy-intensive cooling systems required by current superconductors. Conventional superconductors only work at extremely low temperatures (typically below -200°C), requiring liquid helium or nitrogen cooling that makes them impractical for most applications. A room-temperature superconductor would enable lossless power transmission, ultra-efficient electrical devices, and new applications in computing, transportation, and energy storage.",
-        "The discovery of a room-temperature superconductor would be transformative across multiple industries. Power grids could transmit electricity over vast distances without losses, dramatically improving efficiency and enabling renewable energy from remote locations. Magnetic levitation trains could become economically viable, electric motors and generators could achieve near-perfect efficiency, and quantum computers could operate without complex cooling systems. The technology would also enable ultra-strong electromagnets for applications ranging from medical imaging to particle accelerators.",
-        "At TRL 2, room-temperature superconductors remain hypothetical, with numerous claims over the years that have not been reproducibly verified. Research continues to explore various material classes including hydrides under pressure, cuprates, and novel carbon-based materials. The technology faces fundamental challenges including understanding the mechanisms that could enable room-temperature superconductivity, synthesizing stable materials, and verifying claims with rigorous experimental protocols. However, the potential impact is so enormous that research continues despite the difficulty."
+        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
+        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
+        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1911-04",
-          "event": "Onnes observed the electrical resistance of mercury vanish at 4.19 K in Leiden, the first observation of superconductivity.",
-          "confidence": "high",
+          "level": 2,
+          "reached_on": "1968-04-16",
+          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.aps.org/apsnews/2007/04/this-month-in-physics-history",
-            "title": "This Month in Physics History: April 1911, Onnes discovers superconductivity"
+            "url": "https://patents.google.com/patent/US3517300A/en",
+            "title": "US3517300A - Power converter circuits having a high frequency link"
           }
         },
         {
-          "level": 2,
-          "reached_on": "1964-06",
-          "event": "W. A. Little formulated, in theory, organic polymer superconductors with transition temperatures well above room temperature.",
+          "level": 3,
+          "reached_on": "1995-08",
+          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
           "confidence": "medium",
           "source": {
-            "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.134.A1416",
-            "title": "Possibility of Synthesizing an Organic Superconductor"
+            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
+            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
           }
+        },
+        {
+          "level": 4,
+          "reached_on": "2002-04",
+          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
+          "confidence": "high",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
+            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011",
+          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2012-02",
+          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
+          "confidence": "high",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Controlling the flow of electricity to stabilize the grid",
+          "verdict": null,
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
+        },
+        {
+          "year": 2011,
+          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
+          "verdict": "partial",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
+        },
+        {
+          "year": 2011,
+          "statement": "A smart transformer that utilities can test is ready in five years.",
+          "verdict": "miss",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
         }
       ]
     },
@@ -7676,103 +7773,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
-        }
-      ]
-    },
-    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
-      "level": 7,
-      "explainer": "solid-state-transformers",
-      "explainer_text": {
-        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
-        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
-      },
-      "description": [
-        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
-        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
-        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1968-04-16",
-          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3517300A/en",
-            "title": "US3517300A - Power converter circuits having a high frequency link"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2002-04",
-          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
-          "confidence": "high",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
-            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011",
-          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2012-02",
-          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
-          "confidence": "high",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Controlling the flow of electricity to stabilize the grid",
-          "verdict": null,
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
-        },
-        {
-          "year": 2011,
-          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
-          "verdict": "partial",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
-        },
-        {
-          "year": 2011,
-          "statement": "A smart transformer that utilities can test is ready in five years.",
-          "verdict": "miss",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
         }
       ]
     }
