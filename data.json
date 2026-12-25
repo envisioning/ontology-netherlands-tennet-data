@@ -5630,15 +5630,6 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
-      "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
-      },
-      "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
-      ],
       "history": [
         {
           "level": 1,
@@ -5695,15 +5686,6 @@
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
       "explainer": "self-healing-grid-algorithms",
-      "explainer_text": {
-        "headline": "Software finds a fault, cuts out the damaged section and feeds the rest by another path.",
-        "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
-      },
-      "description": [
-        "Self-healing grid algorithms leverage AI and machine learning to create autonomous power networks capable of detecting, diagnosing, and responding to faults in milliseconds. These systems continuously monitor grid conditions via distributed sensors and smart meters, analyzing anomalies to identify potential failures before they escalate. Upon detecting a fault, the algorithms rapidly isolate the affected section and calculate optimal power rerouting strategies to restore service while maintaining system stability.",
-        "This technology is crucial for modernizing power infrastructure, especially with increasing grid complexity, distributed energy resources, and the impact of extreme weather. Self-healing algorithms can significantly reduce outage durations, enable predictive maintenance by identifying equipment degradation, and facilitate the integration of variable renewable energy sources. They help balance supply and demand across increasingly decentralized networks.",
-        "Early deployments in pilot programs across North America, Europe, and Asia have demonstrated measurable improvements in reliability and customer satisfaction. The convergence of advanced metering, edge computing, and improved communication networks makes widespread adoption increasingly feasible, positioning these algorithms as essential for resilient power systems."
-      ],
       "history": [
         {
           "level": 2,
@@ -6139,15 +6121,6 @@
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
-      ],
       "history": [
         {
           "level": 3,
@@ -6259,15 +6232,6 @@
     "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
       "level": 8,
       "explainer": "grid-digital-twins",
-      "explainer_text": {
-        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
-        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
-      },
-      "description": [
-        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
-        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
-        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
-      ],
       "history": [
         {
           "level": 3,
@@ -6879,6 +6843,71 @@
         }
       ]
     },
+    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
+      "level": 8,
+      "explainer": "decentralised-energy-grid",
+      "explainer_text": {
+        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
+        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
+      },
+      "description": [
+        "Decentralized energy grids disperse power generation across numerous smaller sources like rooftop solar and local wind turbines, integrated into urban infrastructure. Electricity is produced close to where it's consumed and distributed via smart grids. These grids leverage IoT sensors, automated controls, and AI analytics for dynamic balancing of energy supply and demand, enhancing grid stability and renewable integration.",
+        "As of late 2026, residential solar systems commonly include battery storage for peak demand or nighttime use. Smart meters and home energy management systems empower consumers to monitor and adjust their electricity consumption in real-time. Furthermore, peer-to-peer energy trading platforms are enabling individuals to sell surplus energy to neighbours or back to the main grid, fostering local energy economies.",
+        "This approach addresses the growing energy demands and environmental concerns of urban areas. Decentralized systems reduce transmission losses and are inherently more resilient than centralized power plants, mitigating the risk of widespread outages and enhancing energy security. By facilitating the integration of renewable energy sources, these grids significantly contribute to environmental sustainability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980",
+          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-11",
+          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/843057",
+            "title": "Shape of the microgrid"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
+            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-11",
+          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
+            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
+          }
+        }
+      ]
+    },
     "tech:high-temperature-superconductivity-5aabf943-14ad-4e68-a69d-3660c9d2565c": {
       "level": 8,
       "explainer": "high-temperature-superconductivity",
@@ -6941,6 +6970,362 @@
             "url": "https://rcrwireless.com/19970106/archived-articles/ill-superconductor-notes-new-orders",
             "title": "Ill. Superconductor notes new orders (RCR Wireless, 1997-01-06)"
           }
+        }
+      ]
+    },
+    "tech:ultra-high-voltage-dc-transmission-4c527c33-eb57-4ea3-9f88-8e602440bc6c": {
+      "level": 7,
+      "explainer": "ultra-high-voltage-dc-transmission",
+      "explainer_text": {
+        "headline": "Power makes the long journey as direct current at ±800 kV or more, then returns to AC.",
+        "caption": "With losses as low as 3% per thousand kilometres, gigawatts from remote renewable sites can reach distant population centres."
+      },
+      "description": [
+        "Ultra-High Voltage Direct Current (UHVDC) transmission operates at voltage levels of ±800kV and above, converting AC power to DC for long-distance transport to minimize resistive losses. Sophisticated converter stations at each end manage this AC/DC conversion. These systems can transport gigawatts of power over 3,000 kilometers with losses as low as 3% per thousand kilometers, significantly outperforming traditional AC lines.",
+        "UHVDC addresses the geographic mismatch between renewable energy sources and population centers, making large-scale renewable projects in remote areas economically viable. It also helps mitigate renewable intermittency by enabling power pooling across vast regions and can interconnect asynchronous AC grids, fostering continental-scale energy markets.",
+        "Large-scale UHVDC networks are operational, notably in China, with multiple ±800kV and ±1100kV lines. Global projects are emerging, and subsea UHVDC cables are being developed for offshore wind integration. UHVDC is becoming essential for the energy transition, creating a \"planetary energy web\" for enhanced grid stability and resilience."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1976-12",
+          "event": "Hydro-Québec's research institute IREQ reported laboratory switching-surge and DC-bias flashover tests of line and station insulation for ±600 to ±1200 kV DC, under an EPRI project.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/servlets/purl/7215545",
+            "title": "Bipolar HVDC Transmission System Study Between ±600 kV and ±1200 kV: Insulation Studies (EPRI EL-395)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2006-12",
+          "event": "ABB set up an 800 kV class long-term test circuit at STRI in Ludvika to test transformer and wall bushings, arresters, reactors and other equipment outdoors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nsenergybusiness.com/?p=101145",
+            "title": "ABB 800 kV HVDC test site"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009-12",
+          "event": "China Southern Power Grid and Siemens put the first pole of the Yunnan-Guangdong ±800 kV link into operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tdworld.com/overhead-transmission/article/20958443/china-southern-power-grid-puts-worlds-first-800-kv-high-voltage-direct-current-link-into-operation",
+            "title": "China Southern Power Grid puts world's first 800 kV HVDC link into operation"
+          }
+        }
+      ]
+    },
+    "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
+      "level": 6,
+      "explainer": "transactive-energy-platforms",
+      "explainer_text": {
+        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
+        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
+      },
+      "description": [
+        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
+        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
+        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-07",
+          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/1350403.htm",
+            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1981-09",
+          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5232528",
+            "title": "Homeostatic control: the utility/customer marketplace for electric power"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1991",
+          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5841593",
+            "title": "An experiment in real time pricing for control of electric thermal storage systems"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Energy Trading Platforms for Blockchain",
+          "verdict": "persisted",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
+          "verdict": "faded",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
+        }
+      ]
+    },
+    "tech:transactive-energy-platforms-03b297be-d814-46b9-942b-c29fc5122eed": {
+      "level": 6,
+      "explainer": "transactive-energy-platforms",
+      "explainer_text": {
+        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
+        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
+      },
+      "description": [
+        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
+        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
+        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978-07",
+          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://search.isc.ac/inventory/49/1350403.htm",
+            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1981-09",
+          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5232528",
+            "title": "Homeostatic control: the utility/customer marketplace for electric power"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1991",
+          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5841593",
+            "title": "An experiment in real time pricing for control of electric thermal storage systems"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Energy Trading Platforms for Blockchain",
+          "verdict": "persisted",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
+          "verdict": "faded",
+          "about": {
+            "title": "Energy Trading Platforms for Blockchain",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
+        }
+      ]
+    },
+    "tech:room-temperature-superconductor-a6ed737c-8deb-4e74-9714-9162377ec6f3": {
+      "level": 2,
+      "explainer": "room-temperature-superconductor",
+      "explainer_text": {
+        "headline": "A room-temperature superconductor would carry current with zero resistance and no cooling system.",
+        "caption": "Power could travel vast distances without losses, but the material remains hypothetical: no claim has been reproducibly verified."
+      },
+      "description": [
+        "These technologies are materials that can conduct electricity with zero resistance at ambient temperatures and pressures, eliminating the need for expensive and energy-intensive cooling systems required by current superconductors. Conventional superconductors only work at extremely low temperatures (typically below -200°C), requiring liquid helium or nitrogen cooling that makes them impractical for most applications. A room-temperature superconductor would enable lossless power transmission, ultra-efficient electrical devices, and new applications in computing, transportation, and energy storage.",
+        "The discovery of a room-temperature superconductor would be transformative across multiple industries. Power grids could transmit electricity over vast distances without losses, dramatically improving efficiency and enabling renewable energy from remote locations. Magnetic levitation trains could become economically viable, electric motors and generators could achieve near-perfect efficiency, and quantum computers could operate without complex cooling systems. The technology would also enable ultra-strong electromagnets for applications ranging from medical imaging to particle accelerators.",
+        "At TRL 2, room-temperature superconductors remain hypothetical, with numerous claims over the years that have not been reproducibly verified. Research continues to explore various material classes including hydrides under pressure, cuprates, and novel carbon-based materials. The technology faces fundamental challenges including understanding the mechanisms that could enable room-temperature superconductivity, synthesizing stable materials, and verifying claims with rigorous experimental protocols. However, the potential impact is so enormous that research continues despite the difficulty."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1911-04",
+          "event": "Onnes observed the electrical resistance of mercury vanish at 4.19 K in Leiden, the first observation of superconductivity.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aps.org/apsnews/2007/04/this-month-in-physics-history",
+            "title": "This Month in Physics History: April 1911, Onnes discovers superconductivity"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1964-06",
+          "event": "W. A. Little formulated, in theory, organic polymer superconductors with transition temperatures well above room temperature.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.134.A1416",
+            "title": "Possibility of Synthesizing an Organic Superconductor"
+          }
+        }
+      ]
+    },
+    "tech:integrated-autonomous-energy-grid-2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0": {
+      "level": 7,
+      "explainer": "integrated-autonomous-energy-grid",
+      "explainer_text": {
+        "headline": "An AI forecasts supply and demand, then decides where each surge of solar and wind power goes.",
+        "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
+      },
+      "description": [
+        "An integrated autonomous energy grid integrates renewable generation, storage, EVs and demand response into one intelligently managed network. It relies on a network of sensors and smart meters that feed an AI system, which analyses data in real time. AI and machine learning predict supply and demand and optimize energy flows in real time. The grid integrates solar and wind with traditional infrastructure and dynamically adjusts to fluctuations in production and consumption. It can predict renewable generation from weather forecasts and optimize when storage charges and discharges, and these predictive capabilities let the grid anticipate future energy needs.",
+        "The technology addresses solar and wind intermittency, the complexity of distributed resources, real-time balancing and grid stability. Energy demand will rise with urbanisation, which strains existing infrastructure. Such a grid could enable high renewable penetration, reduce energy costs, improve resilience and let communities manage their own energy. It also reduces carbon emissions and increases the energy independence and resilience of cities.",
+        "Applications include smart city energy systems, microgrids that operate independently, and community solar and storage integration. As of 2026, utilities and technology companies are developing and deploying these systems. Challenges include cybersecurity, regulatory approval for automated control, integration with legacy systems and the reliability of AI decisions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2017-10",
+          "event": "NREL researchers published the Autonomous Energy Grids concept: self-optimizing, self-healing cells that coordinate variable generation, storage and controllable loads using real-time data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/1399662",
+            "title": "Autonomous Energy Grids: Preprint"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018",
+          "event": "NREL and Heila Technologies ran NREL autonomous-grid control algorithms on Heila controllers at the Stone Edge Farm microgrid. 20 of its assets acted together as a virtual power plant. The authors call it a small demonstration.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/tomorrows-power-grid-will-be-autonomous",
+            "title": "Tomorrow's Power Grid Will Be Autonomous"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-04",
+          "event": "NREL and Holy Cross Energy ran autonomous energy grid control software in the first houses of Basalt Vista, Colorado. Each home has rooftop solar, a battery and an EV charger. The first family had moved in during 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://federallabs.org/communications/federal-lab-news/with-nrel-technology,-every-home-can-be-its-own-power-plant",
+            "title": "With NREL technology, every home can be its own power plant"
+          }
+        }
+      ]
+    },
+    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
+      "level": 7,
+      "explainer": "solid-state-transformers",
+      "explainer_text": {
+        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
+        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
+      },
+      "description": [
+        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
+        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
+        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1968-04-16",
+          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3517300A/en",
+            "title": "US3517300A - Power converter circuits having a high frequency link"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-08",
+          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
+            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2002-04",
+          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
+          "confidence": "high",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
+            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011",
+          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2012-02",
+          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
+          "confidence": "high",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Controlling the flow of electricity to stabilize the grid",
+          "verdict": null,
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
+        },
+        {
+          "year": 2011,
+          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
+          "verdict": "partial",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
+        },
+        {
+          "year": 2011,
+          "statement": "A smart transformer that utilities can test is ready in five years.",
+          "verdict": "miss",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
         }
       ]
     },
@@ -7078,131 +7463,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-342"
-        }
-      ]
-    },
-    "tech:ultra-high-voltage-dc-transmission-4c527c33-eb57-4ea3-9f88-8e602440bc6c": {
-      "level": 7,
-      "explainer": "ultra-high-voltage-dc-transmission",
-      "explainer_text": {
-        "headline": "Power makes the long journey as direct current at ±800 kV or more, then returns to AC.",
-        "caption": "With losses as low as 3% per thousand kilometres, gigawatts from remote renewable sites can reach distant population centres."
-      },
-      "description": [
-        "Ultra-High Voltage Direct Current (UHVDC) transmission operates at voltage levels of ±800kV and above, converting AC power to DC for long-distance transport to minimize resistive losses. Sophisticated converter stations at each end manage this AC/DC conversion. These systems can transport gigawatts of power over 3,000 kilometers with losses as low as 3% per thousand kilometers, significantly outperforming traditional AC lines.",
-        "UHVDC addresses the geographic mismatch between renewable energy sources and population centers, making large-scale renewable projects in remote areas economically viable. It also helps mitigate renewable intermittency by enabling power pooling across vast regions and can interconnect asynchronous AC grids, fostering continental-scale energy markets.",
-        "Large-scale UHVDC networks are operational, notably in China, with multiple ±800kV and ±1100kV lines. Global projects are emerging, and subsea UHVDC cables are being developed for offshore wind integration. UHVDC is becoming essential for the energy transition, creating a \"planetary energy web\" for enhanced grid stability and resilience."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1976-12",
-          "event": "Hydro-Québec's research institute IREQ reported laboratory switching-surge and DC-bias flashover tests of line and station insulation for ±600 to ±1200 kV DC, under an EPRI project.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/servlets/purl/7215545",
-            "title": "Bipolar HVDC Transmission System Study Between ±600 kV and ±1200 kV: Insulation Studies (EPRI EL-395)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2006-12",
-          "event": "ABB set up an 800 kV class long-term test circuit at STRI in Ludvika to test transformer and wall bushings, arresters, reactors and other equipment outdoors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nsenergybusiness.com/?p=101145",
-            "title": "ABB 800 kV HVDC test site"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009-12",
-          "event": "China Southern Power Grid and Siemens put the first pole of the Yunnan-Guangdong ±800 kV link into operation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tdworld.com/overhead-transmission/article/20958443/china-southern-power-grid-puts-worlds-first-800-kv-high-voltage-direct-current-link-into-operation",
-            "title": "China Southern Power Grid puts world's first 800 kV HVDC link into operation"
-          }
-        }
-      ]
-    },
-    "tech:integrated-autonomous-energy-grid-2d1b0b13-9e8e-4386-b10e-6f3f9519a8e0": {
-      "level": 7,
-      "explainer": "integrated-autonomous-energy-grid",
-      "explainer_text": {
-        "headline": "An AI forecasts supply and demand, then decides where each surge of solar and wind power goes.",
-        "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
-      },
-      "description": [
-        "An integrated autonomous energy grid integrates renewable generation, storage, EVs and demand response into one intelligently managed network. It relies on a network of sensors and smart meters that feed an AI system, which analyses data in real time. AI and machine learning predict supply and demand and optimize energy flows in real time. The grid integrates solar and wind with traditional infrastructure and dynamically adjusts to fluctuations in production and consumption. It can predict renewable generation from weather forecasts and optimize when storage charges and discharges, and these predictive capabilities let the grid anticipate future energy needs.",
-        "The technology addresses solar and wind intermittency, the complexity of distributed resources, real-time balancing and grid stability. Energy demand will rise with urbanisation, which strains existing infrastructure. Such a grid could enable high renewable penetration, reduce energy costs, improve resilience and let communities manage their own energy. It also reduces carbon emissions and increases the energy independence and resilience of cities.",
-        "Applications include smart city energy systems, microgrids that operate independently, and community solar and storage integration. As of 2026, utilities and technology companies are developing and deploying these systems. Challenges include cybersecurity, regulatory approval for automated control, integration with legacy systems and the reliability of AI decisions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2017-10",
-          "event": "NREL researchers published the Autonomous Energy Grids concept: self-optimizing, self-healing cells that coordinate variable generation, storage and controllable loads using real-time data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/1399662",
-            "title": "Autonomous Energy Grids: Preprint"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018",
-          "event": "NREL and Heila Technologies ran NREL autonomous-grid control algorithms on Heila controllers at the Stone Edge Farm microgrid. 20 of its assets acted together as a virtual power plant. The authors call it a small demonstration.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/tomorrows-power-grid-will-be-autonomous",
-            "title": "Tomorrow's Power Grid Will Be Autonomous"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-04",
-          "event": "NREL and Holy Cross Energy ran autonomous energy grid control software in the first houses of Basalt Vista, Colorado. Each home has rooftop solar, a battery and an EV charger. The first family had moved in during 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://federallabs.org/communications/federal-lab-news/with-nrel-technology,-every-home-can-be-its-own-power-plant",
-            "title": "With NREL technology, every home can be its own power plant"
-          }
-        }
-      ]
-    },
-    "tech:room-temperature-superconductor-a6ed737c-8deb-4e74-9714-9162377ec6f3": {
-      "level": 2,
-      "explainer": "room-temperature-superconductor",
-      "explainer_text": {
-        "headline": "A room-temperature superconductor would carry current with zero resistance and no cooling system.",
-        "caption": "Power could travel vast distances without losses, but the material remains hypothetical: no claim has been reproducibly verified."
-      },
-      "description": [
-        "These technologies are materials that can conduct electricity with zero resistance at ambient temperatures and pressures, eliminating the need for expensive and energy-intensive cooling systems required by current superconductors. Conventional superconductors only work at extremely low temperatures (typically below -200°C), requiring liquid helium or nitrogen cooling that makes them impractical for most applications. A room-temperature superconductor would enable lossless power transmission, ultra-efficient electrical devices, and new applications in computing, transportation, and energy storage.",
-        "The discovery of a room-temperature superconductor would be transformative across multiple industries. Power grids could transmit electricity over vast distances without losses, dramatically improving efficiency and enabling renewable energy from remote locations. Magnetic levitation trains could become economically viable, electric motors and generators could achieve near-perfect efficiency, and quantum computers could operate without complex cooling systems. The technology would also enable ultra-strong electromagnets for applications ranging from medical imaging to particle accelerators.",
-        "At TRL 2, room-temperature superconductors remain hypothetical, with numerous claims over the years that have not been reproducibly verified. Research continues to explore various material classes including hydrides under pressure, cuprates, and novel carbon-based materials. The technology faces fundamental challenges including understanding the mechanisms that could enable room-temperature superconductivity, synthesizing stable materials, and verifying claims with rigorous experimental protocols. However, the potential impact is so enormous that research continues despite the difficulty."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1911-04",
-          "event": "Onnes observed the electrical resistance of mercury vanish at 4.19 K in Leiden, the first observation of superconductivity.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.aps.org/apsnews/2007/04/this-month-in-physics-history",
-            "title": "This Month in Physics History: April 1911, Onnes discovers superconductivity"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1964-06",
-          "event": "W. A. Little formulated, in theory, organic polymer superconductors with transition temperatures well above room temperature.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.134.A1416",
-            "title": "Possibility of Synthesizing an Organic Superconductor"
-          }
         }
       ]
     },
@@ -7477,302 +7737,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-120"
-        }
-      ]
-    },
-    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
-      "level": 8,
-      "explainer": "decentralised-energy-grid",
-      "explainer_text": {
-        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
-        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
-      },
-      "description": [
-        "Decentralized energy grids disperse power generation across numerous smaller sources like rooftop solar and local wind turbines, integrated into urban infrastructure. Electricity is produced close to where it's consumed and distributed via smart grids. These grids leverage IoT sensors, automated controls, and AI analytics for dynamic balancing of energy supply and demand, enhancing grid stability and renewable integration.",
-        "As of late 2026, residential solar systems commonly include battery storage for peak demand or nighttime use. Smart meters and home energy management systems empower consumers to monitor and adjust their electricity consumption in real-time. Furthermore, peer-to-peer energy trading platforms are enabling individuals to sell surplus energy to neighbours or back to the main grid, fostering local energy economies.",
-        "This approach addresses the growing energy demands and environmental concerns of urban areas. Decentralized systems reduce transmission losses and are inherently more resilient than centralized power plants, mitigating the risk of widespread outages and enhancing energy security. By facilitating the integration of renewable energy sources, these grids significantly contribute to environmental sustainability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980",
-          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-11",
-          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/843057",
-            "title": "Shape of the microgrid"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
-            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-11",
-          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
-            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
-          }
-        }
-      ]
-    },
-    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
-      "level": 7,
-      "explainer": "solid-state-transformers",
-      "explainer_text": {
-        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
-        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
-      },
-      "description": [
-        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
-        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
-        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1968-04-16",
-          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3517300A/en",
-            "title": "US3517300A - Power converter circuits having a high frequency link"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2002-04",
-          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
-          "confidence": "high",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
-            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011",
-          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2012-02",
-          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
-          "confidence": "high",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Controlling the flow of electricity to stabilize the grid",
-          "verdict": null,
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
-        },
-        {
-          "year": 2011,
-          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
-          "verdict": "partial",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
-        },
-        {
-          "year": 2011,
-          "statement": "A smart transformer that utilities can test is ready in five years.",
-          "verdict": "miss",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
-        }
-      ]
-    },
-    "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
-      "level": 6,
-      "explainer": "transactive-energy-platforms",
-      "explainer_text": {
-        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
-        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
-      },
-      "description": [
-        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
-        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
-        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-07",
-          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/1350403.htm",
-            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1981-09",
-          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5232528",
-            "title": "Homeostatic control: the utility/customer marketplace for electric power"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1991",
-          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5841593",
-            "title": "An experiment in real time pricing for control of electric thermal storage systems"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Energy Trading Platforms for Blockchain",
-          "verdict": "persisted",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
-          "verdict": "faded",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
-        }
-      ]
-    },
-    "tech:transactive-energy-platforms-03b297be-d814-46b9-942b-c29fc5122eed": {
-      "level": 6,
-      "explainer": "transactive-energy-platforms",
-      "explainer_text": {
-        "headline": "A live price signal reaches each device, and the device shifts when it uses power.",
-        "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
-      },
-      "description": [
-        "Transactive energy platforms coordinate supply and demand through market-based, distributed coordination rather than centralized command-and-control. They expose real-time price signals that reflect the cost of electricity, and grid-edge devices such as thermostats, EV chargers, batteries, water heaters and industrial equipment respond to those signals automatically. The architecture uses layered communication that passes price information from wholesale markets through distribution networks to devices, and it aggregates flexibility offers back up the same layers. Devices can shift consumption by minutes or hours without hurting core function, for example through a refrigerator compressor delay, slower EV charging or HVAC pre-cooling.",
-        "The traditional grid is centralized and one-directional, and it struggles to accommodate rooftop solar, home batteries and EVs that both consume and supply power. Transactive platforms address grid congestion at peak times, curtailment of renewables and the lack of price signals, and they enable price discovery from real-time supply and demand. Because local intelligence decides without a central system tracking every device, the approach enables more variable renewables, deferred upgrades and lower costs.",
-        "By 2015, pilot programs had coordinated thousands of residential devices through dynamic pricing. Research initiatives in the Pacific Northwest also tested transactive coordination among buildings and distribution feeders. As of 2025, early pilots in high-renewable regions had demonstrated the viability of peer-to-peer energy trading, with economic benefits and increased engagement. Regulatory frameworks are still evolving to accommodate new market structures, with open challenges around consumer protection, grid stability and equitable access."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-07",
-          "event": "Schweppe (MIT) described utilities and customers buying and selling power at real-time rates set by supply and demand, with multilevel controls and home microcomputers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/1350403.htm",
-            "title": "Power Systems 2000: Hierarchical Control Strategies (IEEE Spectrum 15(7), 42-47)"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1981-09",
-          "event": "Schweppe, Tabors and Kirtley (MIT) proposed Homeostatic Control: customer-site computers respond to utility generating cost in a utility/customer marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5232528",
-            "title": "Homeostatic control: the utility/customer marketplace for electric power"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1991",
-          "event": "First full-scale experiment in real-time pricing control of thermal storage: three New York customers on an experimental real-time rate, with an automated energy management system responding to the price (winter 1989-90).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5841593",
-            "title": "An experiment in real time pricing for control of electric thermal storage systems"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Energy Trading Platforms for Blockchain",
-          "verdict": "persisted",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-204"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2018, companies in Singapore started buying and selling renewable energy certificates on a blockchain-powered system.",
-          "verdict": "faded",
-          "about": {
-            "title": "Energy Trading Platforms for Blockchain",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
         }
       ]
     }
