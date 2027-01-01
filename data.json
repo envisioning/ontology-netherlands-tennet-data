@@ -465,14 +465,13 @@
       "Even with TenneT's 2030 Dutch battery forecast raised to 8.6 GW, short-duration storage cannot cover multi-day winter wind lulls, leaving the Netherlands on track to breach its 4-hour reliability standard from 2028 unless the cabinet secures EU state-aid approval for a capacity mechanism before winter 2029-2030.": "Zelfs nu TenneT de Nederlandse batterijprognose voor 2030 heeft verhoogd naar 8,6 GW, kan kortdurende opslag geen meerdaagse winterse windstiltes opvangen, waardoor Nederland vanaf 2028 de 4-uursnorm voor leveringszekerheid dreigt te overschrijden tenzij het kabinet vóór winter 2029-2030 EU-staatssteungoedkeuring krijgt voor een capaciteitsmechanisme.",
       "The Dutch cabinet notifies and wins European Commission state-aid clearance for a strategic reserve or capacity mechanism by mid-2028.": "Het Nederlandse kabinet meldt vóór medio 2028 een strategische reserve of capaciteitsmechanisme aan en krijgt goedkeuring van de Europese Commissie voor staatssteun.",
       "Existing Dutch gas-fired plants extend commercial lifetimes without a capacity mechanism due to higher scarcity pricing or delayed industrial electrification.": "Bestaande Nederlandse gascentrales verlengen hun commerciële levensduur zonder capaciteitsmechanisme door hogere schaarsteprijzen of tragere industriële elektrificatie.",
-      "Previously assumed high-voltage congestion could only lift after new 380 kV lines finished; revised demand forecasts now prove TenneT can release regional intake headroom years earlier between Hengelo and Zwolle.": "Eerder werd aangenomen dat hoogspanningscongestie pas na nieuwe 380 kV-lijnen kon verdwijnen; herziene vraagprognoses bewijzen dat TenneT tussen Hengelo en Zwolle jaren eerder afnameruimte kan vrijgeven.",
-      "Shifts co-located wind-plus-storage from pilot concept to 196 MWh commercial scale, proving private batteries can actively absorb Dutch grid peaks.": "Tilt batterijen bij windparken van pilotconcept naar commerciële schaal van 196 MWh en bewijst dat private opslag actief Nederlandse netpieken kan dempen.",
+      "A wind farm gets a 196 MWh battery that stores power when the grid is full.": "Een windpark krijgt een batterij van 196 MWh die stroom opslaat als het net vol is.",
       "Tempers optimism that peer-to-peer energy sharing automatically relieves congestion, establishing that poorly designed rules can shift network costs without cutting physical peaks.": "Tempert het optimisme dat energiedelen automatisch congestie oplost en toont aan dat zwakke spelregels netkosten kunnen verschuiven zonder fysieke pieken te verlagen.",
       "Reverses the assumption of imminent Rotterdam port overload, showing slower industrial electrification plus a temporary Europoort transformer buy TenneT room through 2029.": "Keert de aanname van directe overbelasting in de Rotterdamse haven om: tragere industriële elektrificatie en een tijdelijke Europoort-transformator geven TenneT ademruimte tot 2029.",
       "Marks the shift in Dutch congestion policy from designing flexibility instruments (CBC, CSC, TDTR) to testing whether 15,000 queued businesses will actually adopt them.": "Markeert de verschuiving in Nederlands congestiebeleid van het ontwerpen van flexinstrumenten (CBC, CSC, TDTR) naar de praktijktest of 15.000 wachtende bedrijven ze echt benutten.",
-      "Reverses post-2025 gloom over Dutch offshore wind tenders, confirming strong developer appetite for TenneT's standardized 2 GW HVDC grid connections.": "Keert het pessimisme na de mislukte tender van 2025 om en bevestigt sterke ontwikkelaarsvraag naar TenneT's gestandaardiseerde 2 GW HVDC-netaansluitingen.",
+      "Several developers bid for IJmuiden Ver Gamma, after the failed tender of 2025.": "Meerdere ontwikkelaars boden op IJmuiden Ver Gamma, na de mislukte tender van 2025.",
       "Challenges the assumption that 2 GW offshore platforms will be filled in one shot, showing hydrogen economics can force developers into phased 1 GW FIDs.": "Doorbreekt de aanname dat 2 GW-platforms in één keer worden gevuld en toont hoe waterstofeconomie ontwikkelaars tot gefaseerde 1 GW-investeringsbesluiten dwingt.",
-      "Reduces offshore supply-chain execution risk by confirming dedicated vessel capacity is now live for 2,800 km of TenneT's German 2 GW HVDC links.": "Verlaagt het uitvoeringsrisico in de offshore toeleveringsketen nu specifieke scheepscapaciteit operationeel is voor 2.800 km van TenneT's Duitse 2 GW HVDC-verbindingen.",
+      "A new cable-laying ship starts with 2,800 km of cable for TenneT's 2 GW connections in Germany.": "Een nieuw kabellegschip begint met 2.800 km kabel voor de 2GW-verbindingen van TenneT in Duitsland.",
       "Shifts TenneT's core constraint from balance-sheet funding to affordability backlash, as 20% higher HS tariffs and 34% higher EHS revenues trigger acute industrial pushback.": "Verschuift TenneT's hoofdknelpunt van balansfinanciering naar maatschappelijke weerstand, nu 20% hogere HS-tarieven en 34% hogere EHS-inkomsten stevige industriekritiek uitlokken.",
       "Reveals an unexpected policy collision where grid-expansion tariffs rising 2.6-3.7x since 2020 risk strangling the exact grid-scale batteries TenneT needs for flexibility.": "Legt een onverwachte beleidsbotsing bloot waarbij 2,6 tot 3,7 keer hogere transporttarieven sinds 2020 precies de grootschalige batterijen dreigen te verstikken die TenneT voor flexibiliteit nodig heeft.",
       "480 Dutch energy hub initiatives grow 21% yet nearly half stall in exploration": "480 Nederlandse energiehub-initiatieven: 21% groei, maar bijna de helft blijft steken in verkenning",
@@ -505,7 +504,8 @@
       "If energy hub initiatives start concluding group transport agreements with grid operators at scale.": "Als energiehub-initiatieven op grote schaal groepstransportovereenkomsten met netbeheerders gaan sluiten.",
       "We previously framed the squeeze around tariffs alone; we now also see that off-peak load shifting, together with slower expected demand growth, can free limited capacity for queued users in Eemshaven, although it is not shown to lower tariffs.": "Eerder beschreven we de knel alleen rond tarieven; nu zien we ook dat verschuiving naar daluren, samen met tragere verwachte vraaggroei, beperkte capaciteit kan vrijmaken voor gebruikers op de wachtlijst in Eemshaven, al is niet aangetoond dat dit de tarieven verlaagt.",
       "We previously did not address local flexibility as a way to keep industry connected; we now see that its energy hub route is constrained, with nearly half of initiatives stuck in exploration and group transport agreements named as the biggest obstacle.": "Eerder gingen we niet in op lokale flexibiliteit als manier om de industrie aangesloten te houden; nu zien we dat de route via energiehubs beperkt is, nu bijna de helft van de initiatieven vastzit in de verkenning en groepstransportovereenkomsten als grootste obstakel worden genoemd.",
-      "Minister Van Veldhoven: bundled home batteries can join capacity auction": "Minister Van Veldhoven: gebundelde thuisbatterijen kunnen meedoen aan capaciteitsveiling"
+      "Minister Van Veldhoven: bundled home batteries can join capacity auction": "Minister Van Veldhoven: gebundelde thuisbatterijen kunnen meedoen aan capaciteitsveiling",
+      "Lower demand forecasts let TenneT lift the limit on new users between Hengelo and Zwolle. Meppel and Steenwijk still wait until 2032 to 2033.": "Door lagere vraagprognoses kon TenneT de beperking voor nieuwe afnemers tussen Hengelo en Zwolle opheffen. Meppel en Steenwijk wachten nog tot 2032 à 2033."
     }
   },
   "company_map": {
@@ -5086,7 +5086,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-30T23:09:42.505Z",
+  "built_at": "2026-12-31T09:55:25.701Z",
   "implications": [
     {
       "id": "imp-14-8b-capex-surge",
@@ -5338,7 +5338,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Large wind-colocated batteries like the 196 MWh NOP Agrowind system absorb peak generation and ease curtailment, demonstrating physical flexibility alongside grid builds.",
-      "belief_delta": "Shifts co-located wind-plus-storage from pilot concept to 196 MWh commercial scale, proving private batteries can actively absorb Dutch grid peaks.",
+      "belief_delta": "A wind farm gets a 196 MWh battery that stores power when the grid is full.",
       "changes": [
         {
           "node_id": "off-balancing",
@@ -5615,7 +5615,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Renewed developer demand for 2 GW IJmuiden Ver Gamma validates TenneT's standardized 2 GW HVDC platform investments after the failed 2025 offshore tender.",
-      "belief_delta": "Reverses post-2025 gloom over Dutch offshore wind tenders, confirming strong developer appetite for TenneT's standardized 2 GW HVDC grid connections.",
+      "belief_delta": "Several developers bid for IJmuiden Ver Gamma, after the failed tender of 2025.",
       "changes": [
         {
           "node_id": "dept-offshore",
@@ -5638,7 +5638,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Commissioning Fleeming Jenkin de-risks one of TenneT's tightest supply-chain bottlenecks—subsea HVDC cable installation for 2,800 km of German 2 GW links.",
-      "belief_delta": "Reduces offshore supply-chain execution risk by confirming dedicated vessel capacity is now live for 2,800 km of TenneT's German 2 GW HVDC links.",
+      "belief_delta": "A new cable-laying ship starts with 2,800 km of cable for TenneT's 2 GW connections in Germany.",
       "changes": [
         {
           "node_id": "pro-offshore-procure",
@@ -5766,7 +5766,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Updated demand forecasts let TenneT and Enexis release capacity between Hengelo and Zwolle faster than new lines can be built, though Twente and Meppel/Steenwijk remain constrained into the 2030s.",
-      "belief_delta": "Previously assumed high-voltage congestion could only lift after new 380 kV lines finished; revised demand forecasts now prove TenneT can release regional intake headroom years earlier between Hengelo and Zwolle.",
+      "belief_delta": "Lower demand forecasts let TenneT lift the limit on new users between Hengelo and Zwolle. Meppel and Steenwijk still wait until 2032 to 2033.",
       "changes": [
         {
           "node_id": "pro-queues",
@@ -6036,7 +6036,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-tennet",
-    "checked_at": "2026-12-30T23:09:42.473Z",
+    "checked_at": "2026-12-31T09:55:25.666Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -6267,6 +6267,8 @@
         "caption": "It takes more when renewable power is abundant and eases off when supply is short, which helps stabilise the grid."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Control systems watch grid frequency, voltage and price signals and adjust production automatically. An aluminum smelter can briefly reduce the current to its electrolytic cells. A data center can move computing work to another time or place, or change how it runs its cooling.",
         "Flexible demand helps balance a grid with much wind and solar power, using more when supply is plentiful and less when it is short. The limit is the process itself: a plant can only shift as far and as long as its equipment and output allow."
       ],
@@ -6293,7 +6295,7 @@
         },
         {
           "level": 5,
-          "reached_on": "2005-07-28",
+          "reached_on": "2006",
           "event": "The EU CRISP project field test used PowerMatcher to steer flexible local installations and cut the imbalance of a portfolio with a wind farm by over 40%.",
           "confidence": "medium",
           "source": {
@@ -6333,6 +6335,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -6409,6 +6413,9 @@
         "caption": "Commands go out every few seconds to help grids absorb more renewable power, though deployments are still mainly pilots."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The control software reads live grid measurements, weather forecasts, market signals and data from small local resources such as rooftop solar. Reinforcement learning or model-predictive control, which plans ahead using a model of the grid, chooses the next actions. Commands then go every few seconds to batteries, adjustable loads, generators and the inverters that connect equipment to the grid.",
         "Its job is to head off congestion and voltage instability before they occur, so that a grid can absorb more variable renewable power. It can also keep a local microgrid running on its own when the wider grid is disturbed."
       ],
@@ -6463,6 +6470,8 @@
         "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors and smart meters across the grid send readings to an AI system that analyzes them in real time. Machine learning models forecast demand and use weather data to predict solar and wind output. The system then directs energy flows and sets when storage charges or discharges.",
         "Such a grid is meant to stay stable while solar and wind output swings. Instead of treating each resource separately, it coordinates storage and flexible demand to absorb surges and cover shortfalls."
       ],
@@ -6529,6 +6538,8 @@
         "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
       },
       "description": [
+        "A prototype works in real conditions, but we found no use outside tests.",
+        "No record yet: Cost, Fiction.",
         "A solid-state transformer converts incoming power in stages and switches it at a frequency far above that of the grid. High frequency allows a much smaller magnetic core, which still isolates the two sides. Control electronics regulate the output voltage and steer power in either direction, with AC or DC connections.",
         "The job is to link grids, chargers, solar panels, storage and data centers while actively controlling voltage, which a passive transformer cannot do. Its limit comes from the electronics: the design can fail in more ways than an iron-core transformer, especially under grid faults."
       ],
@@ -6620,6 +6631,8 @@
     "tech:ultra-high-voltage-power-grid-c6bf1abd-a50d-4f13-aaad-2e47aab22129": {
       "level": 9,
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Raising the voltage lowers the losses in a power line. On a direct current link, a converter station uses solid-state switches called thyristors to turn alternating current into direct current. A second station near the users turns it back. Alternating current lines at ultra-high voltage help regional grids absorb and distribute that power.",
         "Such a grid moves large blocks of power from distant sources to the regions that use it. A voltage sag in the surrounding alternating current network can disrupt a converter and, in severe cases, set off a chain of failures ending in blackout."
       ],
@@ -6786,6 +6799,8 @@
         "caption": "Distant wind and solar can reach demand centres with low losses, and grids that run out of step can share power."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Converter stations in an HVDC supergrid turn alternating current into direct current for the long haul, then back again for users. Overhead lines or submarine cables carry the power between stations. Voltage source converters control the power flow precisely and can join grids that run out of step with each other.",
         "The network is meant to bring wind, solar and hydro power to distant demand and to balance supply across regions. Its lines lose less energy over long distances than alternating current lines."
       ],
@@ -6922,6 +6937,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -7006,6 +7023,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -7142,6 +7161,8 @@
         "caption": "Semi-submersible and spar hulls built in shipyards open deep-water sites where fixed-bottom structures cannot reach."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Each turbine stands on a floating platform that the mooring lines hold in place. A spar platform stays upright as a long, weighted cylinder with a low center of gravity. A semi-submersible sits partly under water and relies on buoyancy and ballast, while a tension-leg platform is pulled down by taut moorings.",
         "Floating platforms let wind farms use deep water, where winds are often stronger and steadier. Each design also has to suit the ports that handle it and the vessels that install it."
       ],
@@ -7228,6 +7249,8 @@
         "caption": "In favorable weather, existing lines can carry up to 30% more power, which helps utilities defer upgrades."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "Sensors along the line track the temperature and sag of the conductor, the wire that carries the power. They also measure air temperature, wind and sunlight. Algorithms combine these readings with weather forecasts to calculate the ampacity, the highest current the line can safely carry. Grid operators use that figure when they dispatch power and manage congestion.",
         "A fixed rating assumes hot, still, sunny weather, while dynamic rating lets existing lines carry more when conditions cool them. This relieves bottlenecks without building new lines. The extra room depends on the weather, and other equipment connected to the line can cap how much of it is usable."
       ],
@@ -7324,6 +7347,8 @@
         "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
         "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
       ],
@@ -7420,6 +7445,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -7506,6 +7533,8 @@
         "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "A grid-forming inverter's control software sets the voltage and frequency at its connection, instead of copying a signal already on the grid. Algorithms make it behave like a spinning generator, including inertia, which is resistance to sudden frequency changes. Fast current limiting restrains its output during faults.",
         "These inverters help keep grids stable where few spinning generators are running. They can also run an isolated section of grid and restart a network after a blackout, which inverters that only follow the grid are not designed to do."
       ],
@@ -7602,6 +7631,8 @@
         "caption": "Distant wind and solar can reach demand centres with low losses, and grids that run out of step can share power."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "Converter stations in an HVDC supergrid turn alternating current into direct current for the long haul, then back again for users. Overhead lines or submarine cables carry the power between stations. Voltage source converters control the power flow precisely and can join grids that run out of step with each other.",
         "The network is meant to bring wind, solar and hydro power to distant demand and to balance supply across regions. Its lines lose less energy over long distances than alternating current lines."
       ],
@@ -7738,6 +7769,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -7874,6 +7907,8 @@
         "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction.",
         "A machine learning forecaster is trained on historical weather records, satellite imagery, radar data and atmospheric measurements. From these it learns how weather patterns tend to develop. To make a forecast, the trained model takes in observations from sources such as satellites and weather stations and predicts the conditions that follow.",
         "The models are for producing forecasts much faster and with less computing than numerical weather prediction, for uses such as disaster preparedness, farming and renewable power. Their limit comes from learning by example: rare extreme events leave little data to learn from, so they are harder to predict."
       ],
@@ -7960,6 +7995,8 @@
         "caption": "This opens deeper waters to offshore wind, though floating technology is still at an early stage."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 7.1% of total global installed wind power capacity.",
+        "No record yet: Fiction.",
         "In shallower water, offshore wind turbines stand on fixed foundations, most often a monopile, a single steel cylinder driven into the sea floor. Deeper sites use floating platforms held by chains and anchors. A spar floats on a long ballasted column, while a semisubmersible spreads its buoyancy sideways. Cables carry the power to land.",
         "Offshore wind farms supply the onshore grid with power from large turbines placed at sea. Floating platforms open deeper water and can be assembled on shore and towed to the site. Fixed foundations are limited by water depth."
       ],
@@ -8036,6 +8073,8 @@
         "caption": "This can reduce the need for peaker plants, which are typically underused."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A virtual power plant connects to each device over the internet and controls it from the cloud. When the grid sends a signal, the software decides which batteries charge or discharge and which chargers or thermostats change their demand. Their combined response acts like one large unit, while owners keep control of their comfort and needs.",
         "Grid operators use it to store surplus renewable power, cover demand peaks and help hold frequency and voltage steady. It can stand in for fuel-burning peaker plants that sit idle most of the time."
       ],
@@ -8132,6 +8171,8 @@
         "caption": "This can reduce the need for peaker plants, which are typically underused."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A virtual power plant connects to each device over the internet and controls it from the cloud. When the grid sends a signal, the software decides which batteries charge or discharge and which chargers or thermostats change their demand. Their combined response acts like one large unit, while owners keep control of their comfort and needs.",
         "Grid operators use it to store surplus renewable power, cover demand peaks and help hold frequency and voltage steady. It can stand in for fuel-burning peaker plants that sit idle most of the time."
       ],
@@ -8220,6 +8261,120 @@
         }
       ]
     },
+    "tech:subsea-cable-systems-underwater-iot-94e4180b-e625-449c-9cf8-f4233bb4f193": {
+      "level": 6,
+      "explainer": "subsea-cable-systems-underwater-iot",
+      "explainer_text": {
+        "headline": "Light scattered back inside an optical fiber lets a subsea data cable sense vibrations.",
+        "caption": "One cable can act as a continuous array of sensors for seismic activity, ocean currents and passing vessels."
+      },
+      "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Dependencies.",
+        "Through distributed acoustic sensing, a subsea cable that carries traffic between landing stations doubles as a long chain of sensors. The technique analyzes light scattered back inside the optical fiber to detect vibrations along the route. Those signals can come from earthquakes, ocean currents or passing vessels.",
+        "Beyond moving data, such a cable can monitor the environment and help warn coastal regions of tsunamis. A conventional cable only connects its two ends. Anchor strikes, natural disasters and equipment wear can damage the line."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1992-11-15",
+          "event": "R. Juškaitis, A. M. Mamedov, V. T. Potapov and S. V. Shatalin published a distributed fibre sensor that detected the phase of light backscattered in single-mode fibre, and demonstrated reading 28 sensing regions along it.",
+          "confidence": "high",
+          "source": {
+            "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Juskaitis+Shatalin+backscattering+single-mode+fiber",
+            "title": null
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018-02",
+          "event": "DAS interrogator run on a 41.5 km live telecom seafloor cable off Toulon (19-24 Feb 2018). It recorded earthquakes and ocean-solid Earth interactions with coastal-station quality.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920424/",
+            "title": "Distributed sensing of earthquakes and ocean-solid Earth interactions on seafloor telecom cables"
+          }
+        }
+      ]
+    },
+    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
+      "level": 8,
+      "explainer": "decentralised-energy-grid",
+      "explainer_text": {
+        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
+        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use: 42% of global solar PV capacity expansion.",
+        "No record yet: Fiction, Dependencies.",
+        "In a decentralized grid, rooftop solar panels, small wind turbines, batteries and electric vehicles work as one two-way system. Smart inverters, electronic units that control each device's power flow, work with software to match supply and demand. Surplus electricity can be stored or passed to neighbors or the main grid.",
+        "Producing power close to users reduces transmission losses, and local clusters can keep running on their own when the central grid fails. The design's limit is coordination: operators must see and control many small devices, and each connected device is another possible target for cyberattack."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980",
+          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-11",
+          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/843057",
+            "title": "Shape of the microgrid"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
+            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-11",
+          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
+            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
+        }
+      ]
+    },
     "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
       "level": 6,
       "explainer": "transactive-energy-platforms",
@@ -8228,6 +8383,8 @@
         "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A transactive energy platform passes prices that reflect the cost of electricity from wholesale markets through distribution networks to devices. Thermostats, water heaters, batteries and vehicle chargers respond automatically, for example by charging more slowly or pre-cooling a building. Offers to shift demand are added together and passed back up the same layers.",
         "It suits grids where homes both use and supply power, where it can ease peak congestion and waste less renewable generation. Each device decides locally, so no central system has to track them all. Devices can shift their use only by minutes or hours without losing their core function."
       ],
@@ -8294,6 +8451,8 @@
         "caption": "Buildings, EV chargers and water heaters can move demand by minutes or hours without giving up essential functions."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A transactive energy platform passes prices that reflect the cost of electricity from wholesale markets through distribution networks to devices. Thermostats, water heaters, batteries and vehicle chargers respond automatically, for example by charging more slowly or pre-cooling a building. Offers to shift demand are added together and passed back up the same layers.",
         "It suits grids where homes both use and supply power, where it can ease peak congestion and waste less renewable generation. Each device decides locally, so no central system has to track them all. Devices can shift their use only by minutes or hours without losing their core function."
       ],
@@ -8349,126 +8508,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
-        }
-      ]
-    },
-    "tech:subsea-cable-systems-underwater-iot-94e4180b-e625-449c-9cf8-f4233bb4f193": {
-      "level": 6,
-      "explainer": "subsea-cable-systems-underwater-iot",
-      "explainer_text": {
-        "headline": "Light scattered back inside an optical fiber lets a subsea data cable sense vibrations.",
-        "caption": "One cable can act as a continuous array of sensors for seismic activity, ocean currents and passing vessels."
-      },
-      "description": [
-        "Through distributed acoustic sensing, a subsea cable that carries traffic between landing stations doubles as a long chain of sensors. The technique analyzes light scattered back inside the optical fiber to detect vibrations along the route. Those signals can come from earthquakes, ocean currents or passing vessels.",
-        "Beyond moving data, such a cable can monitor the environment and help warn coastal regions of tsunamis. A conventional cable only connects its two ends. Anchor strikes, natural disasters and equipment wear can damage the line."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1993-03-16",
-          "event": "Patent for sensing intrusions along a perimeter by coherent light pulses and Rayleigh backscatter in an optical fibre (filed 1991-07-29). It is the basis of phase-sensitive OTDR sensing.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/US5194847A/en",
-            "title": "Apparatus and method for fiber optic intrusion sensing (US5194847A)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-02",
-          "event": "Juškaitis, Mamedov, Potapov and Shatalin published experimental results on a distributed sensor using interference of Rayleigh backscatter to detect optical path changes along single-mode fibre, with an intruder detector as a use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1364/OL.19.000225",
-            "title": "Interferometry with Rayleigh backscattering in a single-mode optical fiber (Optics Letters 19, 225)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018-02",
-          "event": "DAS interrogator run on a 41.5 km live telecom seafloor cable off Toulon (19-24 Feb 2018). It recorded earthquakes and ocean-solid Earth interactions with coastal-station quality.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920424/",
-            "title": "Distributed sensing of earthquakes and ocean-solid Earth interactions on seafloor telecom cables"
-          }
-        }
-      ]
-    },
-    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
-      "level": 8,
-      "explainer": "decentralised-energy-grid",
-      "explainer_text": {
-        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
-        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
-      },
-      "description": [
-        "In a decentralized grid, rooftop solar panels, small wind turbines, batteries and electric vehicles work as one two-way system. Smart inverters, electronic units that control each device's power flow, work with software to match supply and demand. Surplus electricity can be stored or passed to neighbors or the main grid.",
-        "Producing power close to users reduces transmission losses, and local clusters can keep running on their own when the central grid fails. The design's limit is coordination: operators must see and control many small devices, and each connected device is another possible target for cyberattack."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980",
-          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-11",
-          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/843057",
-            "title": "Shape of the microgrid"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
-            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-11",
-          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
-            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Smart grids and distributed energy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
         }
       ]
     }
