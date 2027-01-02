@@ -6556,12 +6556,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
+          "reached_on": "1971-07",
+          "event": "William McMurray of General Electric published a thyristor \"electronic transformer\" that turns a low-frequency voltage into a roughly 10,000 Hz wave, passes it through a small isolating transformer and rebuilds it at the output. The paper reports experimental data confirming the theory.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+            "url": "https://colab.ws/articles/10.1109%2FTIGA.1971.4181326",
+            "title": "The Thyristor Electronic Transformer: a Power Converter Using a High-Frequency Link"
           }
         },
         {
@@ -6699,12 +6699,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2007-06-21",
-          "event": "China Southern Power Grid ordered the ±800 kV, 5,000 MW Yunnan–Guangdong DC link from Siemens, a commercial contract worth over 300 million euros.",
-          "confidence": "high",
+          "reached_on": "2006-12-27",
+          "event": "State Grid Corporation of China signed main equipment contracts with six Chinese manufacturers for the 1,000 kV Jindongnan–Nanyang–Jingmen UHV AC demonstration line.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.tdworld.com/projects-progress/siemens-constructing-800-kv-dc-link-china-yunnan-guangzhou",
-            "title": "Siemens is Constructing a 800-kV DC Link in China from Yunnan to Guangzhou"
+            "url": "https://www.pinggao.com/content/details_793_1339.html",
+            "title": null
           }
         },
         {
@@ -6806,23 +6806,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1988-10-07",
-          "event": "Ooi files patent (priority 1988-10-07) for a PWM power transmission system: boost-type PWM HVDC stations with gate turn-off switches, including multi-terminal and radial DC networks. The patent reports no experimental data.",
+          "level": 3,
+          "reached_on": "1977",
+          "event": "J. Reeve, I. A. Rose and J. Carr report a central computer controller for a multi-terminal parallel HVDC system, developed on an AC/DC system simulator connected in real time to a minicomputer.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US4941079A/en",
-            "title": "US4941079A - Pulse width modulation power transmission system"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-04",
-          "event": "McGill paper describes a boost-type PWM voltage-source converter for HVDC and reports experimental results from 1-kVA lab models.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6737191",
-            "title": "Voltage angle lock loop control of the boost type PWM converter for HVDC application"
+            "url": "https://www.osti.gov/biblio/5127510",
+            "title": "Central computer controller for multiterminal hvdc transmission systems"
           }
         },
         {
@@ -7307,12 +7297,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2014-11",
-          "event": "Elia awarded Ampacimon a contract for real-time DLR sensors and forecast software for eight cross-border interconnectors. The project was operational in November 2014.",
+          "reached_on": "2000",
+          "event": "A trade article reported that several competing dynamic equipment rating systems were on the market, while utilities such as BC Hydro and Salt River Project ran EPRI's DTCR rating system on their lines and cables.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.tdworld.com/overhead-transmission/article/20969403/dynamic-ratings-increase-efficiency",
-            "title": "Dynamic Ratings Increase Efficiency"
+            "url": "https://go.gale.com/ps/i.do?asid=33ff10ef&id=GALE%7CA62793323&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1",
+            "title": "Dynamic Ratings Boost Transmission Margins"
           }
         }
       ],
@@ -7550,63 +7540,13 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "reached_on": "2001",
+          "event": "SMA launched the Sunny Island, a battery inverter that lets users build their own grid where connecting to the main network is too expensive.",
           "confidence": "medium",
           "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+            "url": "https://www.sma-sunny.com/en/sma-has-turned-30/",
+            "title": "SMA has turned 30"
           }
         }
       ],
@@ -7638,23 +7578,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1988-10-07",
-          "event": "Ooi files patent (priority 1988-10-07) for a PWM power transmission system: boost-type PWM HVDC stations with gate turn-off switches, including multi-terminal and radial DC networks. The patent reports no experimental data.",
+          "level": 3,
+          "reached_on": "1977",
+          "event": "J. Reeve, I. A. Rose and J. Carr report a central computer controller for a multi-terminal parallel HVDC system, developed on an AC/DC system simulator connected in real time to a minicomputer.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US4941079A/en",
-            "title": "US4941079A - Pulse width modulation power transmission system"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-04",
-          "event": "McGill paper describes a boost-type PWM voltage-source converter for HVDC and reports experimental results from 1-kVA lab models.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6737191",
-            "title": "Voltage angle lock loop control of the boost type PWM converter for HVDC application"
+            "url": "https://www.osti.gov/biblio/5127510",
+            "title": "Central computer controller for multiterminal hvdc transmission systems"
           }
         },
         {
@@ -8297,84 +8227,6 @@
         }
       ]
     },
-    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
-      "level": 8,
-      "explainer": "decentralised-energy-grid",
-      "explainer_text": {
-        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
-        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
-      },
-      "description": [
-        "It works in real use, and it is in mainstream use: 42% of global solar PV capacity expansion.",
-        "No record yet: Fiction, Dependencies.",
-        "In a decentralized grid, rooftop solar panels, small wind turbines, batteries and electric vehicles work as one two-way system. Smart inverters, electronic units that control each device's power flow, work with software to match supply and demand. Surplus electricity can be stored or passed to neighbors or the main grid.",
-        "Producing power close to users reduces transmission losses, and local clusters can keep running on their own when the central grid fails. The design's limit is coordination: operators must see and control many small devices, and each connected device is another possible target for cyberattack."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980",
-          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2000-11",
-          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/843057",
-            "title": "Shape of the microgrid"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001",
-          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
-            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2005",
-          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
-            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-11",
-          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
-            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
-          "verdict": "faded",
-          "about": {
-            "title": "Smart grids and distributed energy",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
-        }
-      ]
-    },
     "tech:transactive-energy-platforms-9dc8f9ea-062c-4405-acff-2fa61c334669": {
       "level": 6,
       "explainer": "transactive-energy-platforms",
@@ -8508,6 +8360,84 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-218"
+        }
+      ]
+    },
+    "tech:decentralised-energy-grid-ceb674e7-6570-422a-a26d-8581f39fb9aa": {
+      "level": 8,
+      "explainer": "decentralised-energy-grid",
+      "explainer_text": {
+        "headline": "Power is made close to where it is used, and a smart grid balances where it goes.",
+        "caption": "Surplus can be stored in a battery or sold to neighbours or the main grid, and shorter distances reduce transmission losses."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use: 42% of global solar PV capacity expansion.",
+        "No record yet: Fiction, Dependencies.",
+        "In a decentralized grid, rooftop solar panels, small wind turbines, batteries and electric vehicles work as one two-way system. Smart inverters, electronic units that control each device's power flow, work with software to match supply and demand. Surplus electricity can be stored or passed to neighbors or the main grid.",
+        "Producing power close to users reduces transmission losses, and local clusters can keep running on their own when the central grid fails. The design's limit is coordination: operators must see and control many small devices, and each connected device is another possible target for cyberattack."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980",
+          "event": "Schweppe, Tabors, Kirtley and others (MIT) described Homeostatic Utility Control in IEEE Transactions on Power Apparatus and Systems. It keeps supply and demand in equilibrium through time-varying spot prices, communication with customers and frequency-adaptive load control.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000-11",
+          "event": "Marnay, Rubio and Siddiqui (Berkeley Lab, CERTS) described the microgrid: small generators, storage and loads acting as one controllable entity toward the main grid. They set out the application, with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/843057",
+            "title": "Shape of the microgrid"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001",
+          "event": "A microgrid for 12 houses at Gaidouromantra, Kythnos, was set up under EU projects. It had PV, lead-acid batteries and a diesel backup. SMA tested early bidirectional battery inverters there, and the project tested network control algorithms under real conditions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kleanindustries.com/insights/market-analysis-reports/how-one-island-hopes-to-stay-above-water-by-pioneering-a-solar-powered-microgrid/",
+            "title": "How one island hopes to stay above water by pioneering a solar-powered microgrid"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2005",
+          "event": "A microgrid of fuel cells, photovoltaics and a sodium-sulfur battery, all behind inverters, ran at the Aichi EXPO 2005 site in the NEDO regional power grid demonstration. It separated from the utility grid and stayed controllable through load changes for about three weeks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jstage.jst.go.jp/article/ieejpes/127/1/127_1_145/_article/-char/en",
+            "title": "A Study of Isolated Operation of a Microgrid Configured with New Energy Generators"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-11",
+          "event": "E-Energy Modellstadt Mannheim, led by MVV Energie, began demonstrating an intelligent model grid in a field test with up to 1,500 real participants. It covered decentralised renewable generation, storage and two-way communication between operators and end users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iee.fraunhofer.de/en/research_projects/search/2012/e-energy-modellstadt-mannheim--model-city-mannheim-.html",
+            "title": "E-Energy Modellstadt Mannheim (Model City Mannheim)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "To implement this on a large scale, however, the grid must also transition from a unidirectional power flow model — from large power plants to consumers — to a “smart grid” that supports bi-directional flows from diverse sources and locations.",
+          "verdict": "faded",
+          "about": {
+            "title": "Smart grids and distributed energy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2024-002"
         }
       ]
     }
